@@ -1,6 +1,6 @@
 ---
 name: sigmaos-chroot-maintenance
-description: Maintain SigmaOS-chroot (system): Arch chroot environment component for SigmaOS
+description: "Maintain SigmaOS-chroot (system): Arch chroot environment component for SigmaOS"
 ---
 
 # SigmaOS-chroot Maintenance & Parity Skill
