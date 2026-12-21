@@ -1,6 +1,6 @@
 # SigmaOS-chroot Component Wiki
 
-Arch chroot environment component for SigmaOS
+Faithful port of the GNU coreutils chroot(1) support core:
 
 ## Component contract
 
