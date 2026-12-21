@@ -3,7 +3,7 @@ name = "SigmaOS-chroot"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Arch chroot environment component for SigmaOS"
+description = "Faithful port of the GNU coreutils chroot(1) support core:"
 upstream = []
 
 [contract]
