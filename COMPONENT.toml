@@ -7,7 +7,7 @@ description = "Faithful port of the GNU coreutils chroot(1) support core:"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-chroot"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
