@@ -4,7 +4,7 @@ Faithful port of the GNU coreutils chroot(1) support core:
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-chroot`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
