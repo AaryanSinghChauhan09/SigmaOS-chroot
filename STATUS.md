@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Arch chroot environment component for SigmaOS
+- **Description:** Faithful port of the GNU coreutils chroot(1) support core:
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-chroot` · Version `0.1.0` · Kind `environment_manager` · Category `Utilities`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
