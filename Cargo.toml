@@ -3,7 +3,7 @@ name = "sigmaos-chroot"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "chroot(1)-compatible command runner with special root directory (GNU coreutils 9.4 port)."
+description = "Faithful port of the GNU coreutils chroot(1) support core:"
 
 [dependencies]
 libc = "0.2"
