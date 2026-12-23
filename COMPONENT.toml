@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Faithful port of the GNU coreutils chroot(1) support core:"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
