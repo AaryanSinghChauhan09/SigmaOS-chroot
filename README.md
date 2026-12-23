@@ -1,6 +1,6 @@
 # SigmaOS-chroot
 
-- **Description:** Faithful port of the GNU coreutils chroot(1) support core:
+- **Description:** SigmaOS-native chroot(1) support core:
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~1836 non-empty LOC
 - **Tests:** `tests/` present

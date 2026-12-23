@@ -4,7 +4,7 @@ Arch chroot environment component for SigmaOS
 
 ## Overview
 
-`SigmaOS-chroot` — Faithful port of the GNU coreutils chroot(1) support core:. It follows the fleet-wide
+`SigmaOS-chroot` — SigmaOS-native chroot(1) support core. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
